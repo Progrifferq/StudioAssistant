@@ -1,0 +1,5 @@
+{
+  "name": "StudioAssistant",
+  "description": "An AI-powered assistant for Roblox Studio developers. Generates optimized Luau scripts and game assets like textures and icons using Gemini models.",
+  "requestFramePermissions": []
+}
